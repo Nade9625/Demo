@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-06T09:57:21 GMT-10:00" name="Surefire suite" finished-at="2025-09-06T09:57:46 GMT-10:00" duration-ms="24749">
+    <groups>
+    </groups>
+    <test started-at="2025-09-06T09:57:21 GMT-10:00" name="Surefire test" finished-at="2025-09-06T09:57:46 GMT-10:00" duration-ms="24749">
+      <class name="com.crm.DEMO.createTest.CreateTest">
+        <test-method signature="create()[pri:0, instance:com.crm.DEMO.createTest.CreateTest@56a6d5a6]" started-at="2025-09-06T09:57:21 GMT-10:00" name="create" finished-at="2025-09-06T09:57:46 GMT-10:00" duration-ms="24687" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- create -->
+      </class> <!-- com.crm.DEMO.createTest.CreateTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
